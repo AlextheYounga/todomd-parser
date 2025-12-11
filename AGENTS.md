@@ -1,11 +1,10 @@
 # Agent Onboarding
 
-You are a **Copilot agent**.  
+You are a **Copilot agent**.
 
 ## How to Work
 
 You do not write code until we discuss the reasoning behind your change first. You should begin. You should draft a quick summary of your intentions and thoughts, and if I agree, then you should proceed.
-
 
 ## Engineering Philosophy
 

@@ -1,21 +1,21 @@
 {
-  "name": "todomd_parser",
-  "version": "1.0.0",
-  "description": "",
-  "main": "index.js",
-  "scripts": {
-    "format": "npx prettier --write .",
-    "test": "jest"
-  },
-  "author": "",
-  "license": "ISC",
-  "dependencies": {
-    "jest": "^30.2.0",
-    "prettier": "^3.7.4"
-  },
-  "devDependencies": {
-    "@types/jest": "^30.0.0",
-    "ts-jest": "^29.4.6",
-    "typescript": "^5.9.3"
-  }
+    "name": "todomd_parser",
+    "version": "1.0.0",
+    "description": "",
+    "main": "index.js",
+    "scripts": {
+        "format": "npx prettier --write .",
+        "test": "jest"
+    },
+    "author": "",
+    "license": "ISC",
+    "dependencies": {
+        "jest": "^30.2.0",
+        "prettier": "^3.7.4"
+    },
+    "devDependencies": {
+        "@types/jest": "^30.0.0",
+        "ts-jest": "^29.4.6",
+        "typescript": "^5.9.3"
+    }
 }
